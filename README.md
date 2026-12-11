@@ -1,16 +1,13 @@
-## Hi there 👋
-
-<!--
-**skyraider8403/skyraider8403** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# Family Chore Board
+A simple web page where the boys can check off chores and track their weekly allowance.
+## What it does
+- Lists each kid's chores for the week
+- Tracks completed chores and adds up allowance earned
+- Saves progress in the browser, so there's no login needed
+## How to use it
+Open the live site: https://skyraider8403.github.io/chore-board/
+Or download `index.html` and open it in any web browser.
+## Reporting a problem
+Open an issue on the Issues tab and describe what happened.
+## Built by
+Dave, as a learning project using AI tools and GitHub.
